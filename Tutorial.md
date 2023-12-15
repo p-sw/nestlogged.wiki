@@ -850,3 +850,5 @@ tester.testParameterLoggingWithoutInjection(1);
 It is same as applying `LoggedFunction` to the method.
 
 But still, if you don't want to apply logging decorator to some methods, you have to apply logging decorator to other methods one by one.
+
+## Return Value Logging
