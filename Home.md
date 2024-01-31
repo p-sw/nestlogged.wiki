@@ -1,5 +1,7 @@
 # NestJS Logging Decorators
 
+> WARNING: THIS WIKI IS DEPRECATED. FOR THE NEWER VERSION OF THE DOCUMENTATION, GO TO [WEBSITE](https://nestlogged.worplo.com/)
+
 This package provides a set of decorators can be used for logging functions and routes.
 
 If you want to learn basic things, go to [Tutorial](https://github.com/Worplo/nestlogged/wiki/tutorial).  
